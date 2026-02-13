@@ -1,0 +1,99 @@
+body{
+    background-color: black;
+}
+.container{
+    position: relative;
+    /* display: inline-block; */
+    border: solid 1px white;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 80%;
+    max-width: 250px;
+    margin: 20px auto;
+    /* padding: 10px; */
+}
+.wallpaper{
+   display: fit-content;
+   width: 100%;
+   height: 100%;
+}
+
+.ng{ color: white;
+    position: absolute;
+    top: 2%;
+    left: 4%;
+    font-family: "Lora", serif;
+    font-size:14px;
+}
+
+.airtel{
+    position: absolute;
+    top: 2%;
+    left: 74%;
+    font-family:"Lora", serif;
+
+}
+.time{
+    color: white;
+    position: absolute;
+    top: 15%;
+    left: 25%;
+    font-size: 50px;
+    font-family: "Lora", serif;
+}
+.feb{
+    color: white;
+}
+.battery{
+    position: absolute;
+    top: 1.7%;
+    right:2%;
+}
+.feb{
+    position: absolute;
+    top: 27%;
+    right: 17%;
+    font-size: 15px;
+    font-family: "Lora", serif;
+}   
+.dnd{
+    position: absolute;
+    top: 32%;
+    right: 50%;
+}
+.unlock{
+    color: white;
+    position: absolute;
+    bottom: 8%;
+    left: 27%;
+    font-family: "Lora", serif;
+}
+.camera{
+    position: absolute;
+    bottom: 6%;
+    right: 5%;
+}
+.torch{
+    position: absolute;
+    bottom: 6%;
+    left: 5%;
+}
+.cr7{
+    width: 40%;
+    color: white;
+    position: absolute;
+    bottom: 2%;
+    left: 29%;
+    height: 5px;
+    border-radius: 35px;
+    background-color: white;
+}
+.pal{
+    position: absolute;
+    top: 2%;
+    left: 34%;
+    width: 70px;
+    height: 15px;
+    background-color: black;
+    border-radius: 30px;
+}
